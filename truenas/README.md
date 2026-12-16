@@ -57,7 +57,9 @@ Starting Truenas might take some more time than normally as there are some disks
 ![save configuration](image-2.png)
 Save the current configuration.  
 
-
+> [!CAUTION]
+> Make sure that your browser doesn't block the download of the .tar file!  
+> Use the `keep the file` option if needed. 
 
 ![install update](image-3.png)  
 Install the available update.
